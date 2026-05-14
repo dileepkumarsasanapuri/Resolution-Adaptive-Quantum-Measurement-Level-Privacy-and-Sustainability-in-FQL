@@ -1,0 +1,8 @@
+myenv/
+__pycache__/
+
+# Large dataset files (too big for GitHub)
+data/
+
+# OS files
+.DS_Store
